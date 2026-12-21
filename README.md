@@ -1,0 +1,1 @@
+# Advent-of-Code-1-2026-three-highest-numbers-multiplied-in-AppleScript
